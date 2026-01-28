@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Case Generator using Ollama</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>⚡ Test case Generator using ollama</h1>
+            <p>Manual Test Cases • Secure • Private</p>
+
+
+
+        </header>
+
+        <main id="chat-interface">
+            <div id="messages" class="messages-area">
+                <div class="message system">
+                    👋 Ready. Describe a feature or paste a requirement to generate manual test cases.
+
+
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea id="code-input" placeholder="Paste code here..."></textarea>
+                <button id="send-btn">Generate ⚡</button>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="app.js?v=2"></script>
+
+</body>
+
+</html>
